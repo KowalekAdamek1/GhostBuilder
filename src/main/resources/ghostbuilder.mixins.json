@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.ghostbuilder.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin", "MouseMixin", "KeyboardInputMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

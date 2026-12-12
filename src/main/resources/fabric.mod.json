@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "ghostbuilder",
+  "version": "1.0.0",
+  "name": "GhostBuilder",
+  "description": "Zaznacz ghost bloki patykiem, a bot je zbuduje.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.ghostbuilder.GhostBuilder"] },
+  "mixins": ["ghostbuilder.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
